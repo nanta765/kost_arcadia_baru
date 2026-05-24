@@ -1,0 +1,370 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Resident Dashboard - Kos Arcadia</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#aacdd1",
+                    "surface-bright": "#fbf9f5",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e4e2de",
+                    "secondary": "#456554",
+                    "on-primary-container": "#84a6ab",
+                    "background": "#fbf9f5",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1a",
+                    "surface-container-low": "#f5f3ef",
+                    "primary": "#00262a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#4b6b5a",
+                    "tertiary": "#2e1f07",
+                    "inverse-on-surface": "#f2f0ed",
+                    "on-secondary-fixed": "#012114",
+                    "secondary-fixed-dim": "#accfba",
+                    "surface-container": "#efeeea",
+                    "tertiary-fixed": "#fbdeb9",
+                    "tertiary-container": "#46341a",
+                    "surface-dim": "#dbdad6",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e4e2de",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#2e4d3e",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e4",
+                    "on-surface-variant": "#414849",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#b69c7b",
+                    "outline": "#717879",
+                    "on-primary-fixed": "#001f23",
+                    "primary-container": "#1a3c40",
+                    "surface-tint": "#436468",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "inverse-surface": "#30312e",
+                    "inverse-primary": "#aacdd1",
+                    "on-tertiary-fixed-variant": "#564428",
+                    "primary-fixed": "#c5e9ee",
+                    "outline-variant": "#c1c8c9",
+                    "tertiary-fixed-dim": "#dec29f",
+                    "secondary-container": "#c7ebd6",
+                    "surface": "#fbf9f5",
+                    "on-primary-fixed-variant": "#2b4c50",
+                    "secondary-fixed": "#c7ebd6",
+                    "on-tertiary-fixed": "#271903"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-mobile": "40px",
+                    "base": "8px",
+                    "gutter": "16px",
+                    "container-padding": "24px",
+                    "section-gap-desktop": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-lg": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm shadow-primary/5">
+<div class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<a href="/landing_page_updated_kos_arcadia/code.html" class="font-display-lg text-display-lg font-bold text-primary tracking-tight">Kos Arcadia</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="/landing_page_updated_kos_arcadia/code.html">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Rooms</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Amenities</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Location</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-lg text-label-lg active:scale-95 transition-transform duration-150">Book Now</button>
+</div>
+<div class="flex md:hidden items-center">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-container-padding py-8 flex flex-col md:flex-row gap-8 min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-full md:w-64 flex flex-col gap-2">
+<nav class="flex flex-row md:flex-col overflow-x-auto scrollbar-hide md:overflow-visible gap-1 bg-surface-container-low p-2 rounded-xl">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-primary-container text-on-primary-container font-semibold transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-lg text-label-lg">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-primary/5 transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-lg text-label-lg">Payments</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-primary/5 transition-all" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-label-lg text-label-lg">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-primary/5 transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-lg text-label-lg">Settings</span>
+</a>
+</nav>
+<!-- Resident Profile Quick Info -->
+<div class="hidden md:flex flex-col items-center p-6 mt-4 bg-surface-container-high rounded-2xl border border-outline-variant/20">
+<div class="w-20 h-20 rounded-full bg-primary-fixed mb-4 overflow-hidden shadow-inner ring-4 ring-background">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional and friendly portrait of a young male resident for a luxury boarding house profile. He is smiling warmly against a soft, sun-drenched tropical garden background. The lighting is bright and airy, reflecting the premium minimalist aesthetic of a high-end coastal resort. The overall mood is welcoming, clean, and organized." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzqnVqzn1TWvjwpxSKFC_dCPhDCvD7EuMh9Al0KBCcG2LAHz1WY-aKhzqGenKWjB6KX5QSj2TTC-uTPgKAlRF9SI12_z0Qq0k79FUM8Nr1mSt2rKugOj8JVFi7YXjBPLvbAWLQ2YXFHaAdaOxQP4yg9-CeBcZAFYUh3M7XOyooyvkqA57dhfaftqi61twzDKwKdNk7Ky9fGOXIu7poyBx-9hF88qvIJgCL1iJ8PLbyIRTWeqj2jjodTYGVTPVQMaBtNljGJ7MF0MA">
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Budi Setiawan</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Unit 204 • Premium Deluxe</p>
+</div>
+</aside>
+<!-- Main Content Area -->
+<section class="flex-1 space-y-8">
+<!-- Welcome Header -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="font-headline-lg text-headline-lg md:text-headline-lg text-primary">Selamat Datang, Budi</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Check your property status and manage your stay in Lombok.</p>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full w-fit">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm">Active Resident</span>
+</div>
+</header>
+<!-- Overview Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Monthly Bill Card -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/30 shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-xl bg-error-container/10 text-error">
+<span class="material-symbols-outlined text-[32px]">receipt_long</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">Due in 3 days</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">Monthly Bill</p>
+<h2 class="font-headline-lg text-headline-lg text-primary">Rp 4.500.000</h2>
+<button onclick="window.location.href='/pembayaran_kos_arcadia/code.html'" class="mt-6 w-full py-3 bg-primary text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-transform">
+                        Bayar Tagihan
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Wi-Fi Card -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-xl bg-primary-fixed-dim/20 text-primary">
+<span class="material-symbols-outlined text-[32px]">wifi</span>
+</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">Active Wi-Fi Password</p>
+<div class="flex items-center justify-between bg-surface-container-low px-4 py-3 rounded-xl border border-dashed border-outline mt-2">
+<code class="font-bold text-primary tracking-widest">ARCADIA_2024_RES</code>
+<button class="text-primary-container hover:text-primary transition-colors">
+<span class="material-symbols-outlined">content_copy</span>
+</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">speed</span>
+                        Up to 100 Mbps Unlimited
+                    </p>
+</div>
+<!-- Booking/Unit Status -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/30 shadow-sm overflow-hidden relative">
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 rounded-xl bg-secondary-container/30 text-secondary">
+<span class="material-symbols-outlined text-[32px]">apartment</span>
+</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1">Booking Status</p>
+<h2 class="font-headline-md text-headline-md text-primary">Confirmed</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Check-in: 12 Jan 2024</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Contract ends: 12 Jan 2025</p>
+</div>
+<!-- Aesthetic leaf pattern backdrop -->
+<div class="absolute -bottom-4 -right-4 opacity-5 text-primary">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+</div>
+</div>
+<!-- Quick Actions Section -->
+<section>
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Quick Actions</h3>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<button class="flex items-center gap-4 p-4 bg-surface-container-high rounded-2xl hover:bg-primary-fixed transition-colors text-left group">
+<div class="p-3 bg-background rounded-xl text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">handyman</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">Lapor Kerusakan</span>
+</button>
+<button class="flex items-center gap-4 p-4 bg-surface-container-high rounded-2xl hover:bg-primary-fixed transition-colors text-left group">
+<div class="p-3 bg-background rounded-xl text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">person_edit</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">Ubah Profil</span>
+</button>
+<button class="hidden md:flex items-center gap-4 p-4 bg-surface-container-high rounded-2xl hover:bg-primary-fixed transition-colors text-left group col-span-2 md:col-span-1">
+<div class="p-3 bg-background rounded-xl text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">local_laundry_service</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">Request Laundry</span>
+</button>
+</div>
+</section>
+<!-- Recent Payment History -->
+<section class="bg-surface-container-lowest rounded-3xl border border-outline-variant/30 shadow-sm overflow-hidden">
+<div class="px-8 py-6 border-b border-outline-variant/20 flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary">Recent Activity</h3>
+<button class="text-primary font-label-lg text-label-lg hover:underline transition-all">View All History</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-label-lg text-label-lg text-on-surface-variant">Description</th>
+<th class="px-8 py-4 font-label-lg text-label-lg text-on-surface-variant">Date</th>
+<th class="px-8 py-4 font-label-lg text-label-lg text-on-surface-variant">Amount</th>
+<th class="px-8 py-4 font-label-lg text-label-lg text-on-surface-variant text-right">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="font-label-lg text-label-lg text-primary">Monthly Rent - February</span>
+</div>
+</td>
+<td class="px-8 py-5 text-on-surface-variant">01 Feb 2024</td>
+<td class="px-8 py-5 font-bold text-primary">Rp 4.500.000</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold">Successful</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="font-label-lg text-label-lg text-primary">Electricity Excess Fee</span>
+</div>
+</td>
+<td class="px-8 py-5 text-on-surface-variant">25 Jan 2024</td>
+<td class="px-8 py-5 font-bold text-primary">Rp 125.000</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold">Successful</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed-dim">pending</span>
+<span class="font-label-lg text-label-lg text-primary">Maintenance Request - AC Service</span>
+</div>
+</td>
+<td class="px-8 py-5 text-on-surface-variant">18 Jan 2024</td>
+<td class="px-8 py-5 font-bold text-primary">-</td>
+<td class="px-8 py-5 text-right">
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full text-xs font-bold">Completed</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest border-t border-outline-variant/20 mt-section-gap-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-section-gap-mobile md:gap-section-gap-desktop w-full px-container-padding py-16 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Kos Arcadia</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Luxury Managed Boarding in the heart of Lombok. Tranquility meets professional living.</p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary mb-6 uppercase tracking-wider">Quick Links</h4>
+<div class="flex flex-col gap-3">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">About Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary mb-6 uppercase tracking-wider">Resources</h4>
+<div class="flex flex-col gap-3">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">FAQ</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-primary mb-6 uppercase tracking-wider">Copyright</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">
+                    © 2024 Kos Arcadia Lombok. Luxury Managed Boarding. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for Copy Password
+        document.querySelector('button .material-symbols-outlined:contains("content_copy")')?.parentElement.addEventListener('click', function() {
+            const code = this.previousElementSibling.innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                const icon = this.querySelector('.material-symbols-outlined');
+                icon.innerText = 'check';
+                setTimeout(() => icon.innerText = 'content_copy', 2000);
+            });
+        });
+
+        // Add pseudo-selector support for JS (if needed for the above query)
+        // Since :contains is not standard, we find it specifically
+        const copyBtn = [...document.querySelectorAll('button')].find(btn => btn.innerText.includes('content_copy'));
+        if (copyBtn) {
+            copyBtn.addEventListener('click', function() {
+                const code = this.previousElementSibling.innerText;
+                navigator.clipboard.writeText(code).then(() => {
+                    const icon = this.querySelector('.material-symbols-outlined');
+                    icon.innerText = 'check';
+                    icon.style.color = '#456554'; // Secondary color
+                    setTimeout(() => {
+                        icon.innerText = 'content_copy';
+                        icon.style.color = '';
+                    }, 2000);
+                });
+            });
+        }
+    </script>
+</body></html>

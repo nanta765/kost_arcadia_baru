@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#aacdd1",
+                    "surface-bright": "#fbf9f5",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e4e2de",
+                    "secondary": "#456554",
+                    "on-primary-container": "#84a6ab",
+                    "background": "#fbf9f5",
+                    "error": "#ba1a1a",
+                    "on-background": "#1b1c1a",
+                    "surface-container-low": "#f5f3ef",
+                    "primary": "#00262a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#4b6b5a",
+                    "tertiary": "#2e1f07",
+                    "inverse-on-surface": "#f2f0ed",
+                    "on-secondary-fixed": "#012114",
+                    "secondary-fixed-dim": "#accfba",
+                    "surface-container": "#efeeea",
+                    "tertiary-fixed": "#fbdeb9",
+                    "tertiary-container": "#46341a",
+                    "surface-dim": "#dbdad6",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e4e2de",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#2e4d3e",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e4",
+                    "on-surface-variant": "#414849",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#b69c7b",
+                    "outline": "#717879",
+                    "on-primary-fixed": "#001f23",
+                    "primary-container": "#1a3c40",
+                    "surface-tint": "#436468",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1b1c1a",
+                    "inverse-surface": "#30312e",
+                    "inverse-primary": "#aacdd1",
+                    "on-tertiary-fixed-variant": "#564428",
+                    "primary-fixed": "#c5e9ee",
+                    "outline-variant": "#c1c8c9",
+                    "tertiary-fixed-dim": "#dec29f",
+                    "secondary-container": "#c7ebd6",
+                    "surface": "#fbf9f5",
+                    "on-primary-fixed-variant": "#2b4c50",
+                    "secondary-fixed": "#c7ebd6",
+                    "on-tertiary-fixed": "#271903"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-mobile": "40px",
+                    "base": "8px",
+                    "gutter": "16px",
+                    "container-padding": "24px",
+                    "section-gap-desktop": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-lg": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .backdrop-blur-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .room-card:hover .room-image {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/5">
+<nav class="flex justify-between items-center w-full px-container-padding py-4 max-w-7xl mx-auto">
+<div class="font-display-lg text-display-lg font-bold text-primary tracking-tight"><div class="flex items-center gap-3"><img alt="Kos Arcadia Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM7oFxFTRr7WgXfi_bedyDRx8oa3q__UYVdM58oaVgpQ23gM_LE2Eh6DaqRFfM56_djfzRTgNeb6NmJmnUbr5B4sodRFY_PVBlbE4_wYadWU3TwD3Yj2X8fjCQS-7yE-yuiuZLl23wGFyHp0F7-Ziv3IE4asWD9PWmTrQnTz1zzIBsXr4MR_Efd1LMDnLxKuTv_zCOVppCVGf5XBaaLT4I-Og--rawNAPRU0_6pz8BrzuUKvpK9Snw7nqOUwdgpkAUlXjV37MVzUc"/><span>Kos Arcadia</span></div></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary border-b-2 border-primary pb-1 font-bold font-label-lg text-label-lg" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#rooms">Rooms</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#amenities">Amenities</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg" href="#location">Location</a>
+</div>
+<div class="flex items-center gap-4">
+<button onclick="window.location.href='/proses_booking_kos_arcadia/code.html'" class="hidden md:block bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-lg text-label-lg active:scale-95 transition-all hover:bg-primary-container hover:shadow-lg">
+                    Book Now
+                </button>
+<div class="md:hidden flex items-center">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A breathtaking luxury villa in Lombok overlooking a turquoise ocean bay. The scene captures the essence of a tropical paradise with lush green palms swaying in a gentle breeze, golden hour sunlight bathing the modern architectural lines of the property in warmth. The sky is a gradient of soft oranges and deep blues, reflecting the serene and exclusive atmosphere of Kos Arcadia." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXnAZzqwYH4PSUlKu5dXRIYGvjbtk-0CRSPeBNa399DL4kI2zlrW1gR2qseM1N0pswvBNAlilW1Q3zTdmmK7ZcxKykdS3nyoUdwtTcUps30N4jv3p6MwG-EQ8_sNCR1-qg3oAfBjGZfyAcncYlMGImuWS0fgH1dZ_G2gaFXuFJ4wsJiQVI2xM6cAYQbudKD62bm39wlwB1Xs9NWVEnQY3DGtGGTBfQqoux9Yk-OhTP31JRcx_nEliAdbQFDwgXVEvO3lL6Oa7hSIM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-container-padding py-section-gap-mobile md:py-section-gap-desktop">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1.5 bg-secondary-container text-on-secondary-container rounded-full font-label-lg text-label-lg mb-6 uppercase tracking-widest">Premium Living in Lombok</span>
+<h1 class="font-display-lg text-display-lg text-on-primary mb-8 leading-tight">Kos Eksklusif di Jantung Lombok</h1>
+<p class="font-body-lg text-body-lg text-surface-bright/90 mb-10 max-w-lg">
+                        Nikmati kenyamanan hunian modern dengan nuansa resort tropis. Terletak strategis untuk gaya hidup produktif dan relaksasi total.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button onclick="window.location.href='/proses_booking_kos_arcadia/code.html'" class="bg-primary text-on-primary px-10 py-4 rounded-xl font-label-lg text-label-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+                            Booking Sekarang
+                        </button>
+<button class="bg-surface/10 backdrop-blur-md border border-surface/30 text-surface-bright px-10 py-4 rounded-xl font-label-lg text-label-lg hover:bg-surface/20 transition-all">
+                            Lihat Galeri
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Amenities Section (The "Quiet Chips" & Bento Style) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface" id="amenities">
+<div class="max-w-7xl mx-auto px-container-padding">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Fasilitas Lengkap &amp; Modern</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Standar kenyamanan bintang lima untuk mendukung produktivitas dan istirahat Anda setiap hari.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<!-- Amenity Cards -->
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">ac_unit</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Air Conditioner</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">wifi</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">High Speed WiFi</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">thermometer</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Water Heater</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">cooking</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Shared Kitchen</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">local_parking</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Large Parking</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">videocam</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">24/7 CCTV</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">shield</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Security Guard</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col items-center text-center hover:bg-secondary-container transition-colors group">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">cleaning_services</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">Daily Cleaning</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Room Showcase Gallery -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-bright" id="rooms">
+<div class="max-w-7xl mx-auto px-container-padding">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Pilihan Kamar</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Tersedia 18 unit eksklusif dengan desain minimalis tropis.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="max-w-4xl mx-auto"><div class="room-card group cursor-pointer bg-surface-container-low rounded-[32px] overflow-hidden flex flex-col md:flex-row shadow-sm hover:shadow-xl transition-all duration-300"><div class="relative overflow-hidden md:w-1/2 aspect-square md:aspect-auto"><img alt="Deluxe Arcadia Room" class="room-image w-full h-full object-cover transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaL9Z0DMnmOI5XkoZ1Gpd3UdTSOjSqOj_Hr2LdFXQOnwD0rdeUgYuOvyd6duuwls5JWql4e5xxbdiGLKZp4rSCMEXw91Rv-G2_FG_68XzTny6tBejj6zpavtDIW60h9fujrdcUgjJQYaU2-PapvZzJQG36HZu9gvA-bXMjqjTbV2YQ7xblC0gJbreWe7TvTJX2WBIHYTW-u1Cj7cdfoy4OW4kF_Gl58zwaMN_WBR_zDGF6pwd9Ldr-JE2r4W7TAVtuiapcRelKPEc"/><div class="absolute top-6 left-6 bg-primary text-on-primary px-5 py-2.5 rounded-full font-label-lg text-label-lg shadow-lg">Rp 3.500.000/bln</div></div><div class="p-8 md:p-12 md:w-1/2 flex flex-col justify-center"><div><span class="inline-block px-3 py-1 bg-secondary/10 text-secondary rounded-full font-label-sm text-label-sm mb-4">Tersedia 18 Unit</span><h3 class="font-display-lg text-headline-lg text-primary mb-4">Deluxe Arcadia Room</h3><p class="font-body-md text-on-surface-variant mb-8">Nikmati pengalaman tinggal eksklusif dengan desain minimalis tropis yang menenangkan. Setiap unit dirancang untuk memberikan kenyamanan maksimal.</p><div class="flex flex-wrap gap-6 text-on-surface-variant"><div class="flex items-center gap-2"><span class="material-symbols-outlined">square_foot</span><span class="font-label-lg">24 m²</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined">bed</span><span class="font-label-lg">King Size</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined">apartment</span><span class="font-label-lg">18 Kamar Tersedia</span></div></div><button onclick="window.location.href='/proses_booking_kos_arcadia/code.html'" class="mt-10 bg-primary text-on-primary px-8 py-3 rounded-full font-label-lg hover:bg-primary-container transition-colors w-full md:w-fit">Booking Sekarang</button></div></div></div></div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop overflow-hidden" id="location">
+<div class="max-w-7xl mx-auto px-container-padding">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Lokasi Strategis</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">distance</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary">5 Menit ke Pusat Kota</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Akses mudah ke perkantoran, bank, dan pusat perbelanjaan utama di Mataram.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">restaurant</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary">Dikelilingi Pusat Kuliner</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Beragam pilihan cafe dan restoran populer hanya dalam jangkauan berjalan kaki.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">flight</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary">30 Menit ke Bandara Internasional</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Kemudahan akses transportasi bagi Anda yang sering bepergian keluar kota.</p>
+</div>
+</div>
+</div>
+<button class="mt-10 flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+<span>Buka di Google Maps</span>
+<span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+<div class="relative h-[400px] rounded-3xl overflow-hidden shadow-2xl border-4 border-surface shadow-primary/10">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist 3D map representation of a coastal city in Lombok, highlighting the strategic location of Kos Arcadia near key landmarks. The map uses a soft, neutral color palette with primary ocean blue accents for the sea and property icon. The lighting is bright and clear, emphasizing accessibility and prime positioning." data-location="Mataram, Lombok" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6G3HkKeATGfc3xJpGwiAr_Wm9LGD9oKX4g6h8vRYutimnNViZjO5ufM3Jg1MSojxQzepI8Miy7dm5xgCgrfhuQ5xdvpfHSh-xTLCqarlVszb4rdbN9gXJ87dCzng_097gWkyEQTCBL7XCaLWd-DzhqO_Cxk7VCqFQ5_pXslNC_VWyMae52cWgZ64LO0k5v-p6rQFLIyNQAMSgTvqQ9ecvAVIvysPiQQknAZ5Q2xCW9Esm8c8aEk--iTWXzZOP1loAbCjXQg-2o2s"/>
+<div class="absolute bottom-6 left-6 right-6 bg-surface/90 backdrop-blur-md p-6 rounded-2xl border border-outline-variant/30">
+<p class="font-label-lg text-label-lg text-primary mb-1">Jl. Arcadia Residence No. 18</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Mataram, Nusa Tenggara Barat</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-primary text-on-primary">
+<div class="max-w-4xl mx-auto px-container-padding text-center">
+<h2 class="font-headline-lg text-headline-lg mb-6">Siap Pindah ke Hunian Impian Anda?</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim mb-10">Unit terbatas! Jangan lewatkan kesempatan untuk tinggal di lingkungan eksklusif dengan fasilitas lengkap di Lombok.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button onclick="window.location.href='/proses_booking_kos_arcadia/code.html'" class="bg-primary-fixed text-on-primary-fixed px-10 py-5 rounded-full font-display-lg text-label-lg text-xl hover:bg-white transition-all shadow-lg active:scale-95">
+                        Booking Sekarang
+                    </button>
+<button class="border-2 border-primary-fixed-dim text-primary-fixed-dim px-10 py-5 rounded-full font-label-lg text-label-lg hover:bg-primary-fixed-dim hover:text-primary transition-all">
+                        Hubungi WhatsApp
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width bg-surface-container-highest border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-section-gap-mobile md:gap-section-gap-desktop w-full px-container-padding py-16 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md font-bold text-primary mb-6">Kos Arcadia</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Luxury Managed Boarding in the heart of Lombok. Experience comfort, safety, and modern living.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center hover:bg-primary/10 text-primary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center hover:bg-primary/10 text-primary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6 tracking-wider">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#home">About Us</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#rooms">Rooms</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#amenities">Amenities</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6 tracking-wider">Support</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Contact</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-primary uppercase mb-6 tracking-wider">Contact Info</h4>
+<div class="space-y-4 text-on-surface-variant font-body-md text-body-md">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+                        Mataram, Lombok, NTB
+                    </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">call</span>
+                        +62 812 3456 7890
+                    </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+                        hello@kosarcadia.com
+                    </p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-container-padding py-8 border-t border-outline-variant/10 text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Kos Arcadia Lombok. Luxury Managed Boarding.</p>
+</div>
+</footer>
+<script>
+        // Smooth scroll interaction
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple sticky header background change
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>
